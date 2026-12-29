@@ -1,6 +1,6 @@
 # Open Tool - Releases
 
-Open Tool is a small Windows app for home routers. It refreshes your home internet connection (no install needed).
+Open Tool is a small Windows app for home routers. It resets the limit tied to your internet connection (no install needed).
 
 ## Download
 
@@ -8,7 +8,7 @@ Get `Open-Tool.exe` from the latest release:
 
 https://github.com/Aboelsaad77/Open-Tool-Releases/releases/latest
 
-Run it. On first start, enter your license key or use the trial.
+Run it. On first start, enter your license key or use the trial. On the Home screen, press **Reset limit**.
 
 ## Updates
 
