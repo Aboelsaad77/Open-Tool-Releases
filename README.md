@@ -1,6 +1,6 @@
 # Open Tool - Releases
 
-Open Tool is a small Windows app for changing your home internet IP (no install needed).
+Open Tool is a small Windows app for home routers. It refreshes your home internet connection (no install needed).
 
 ## Download
 
